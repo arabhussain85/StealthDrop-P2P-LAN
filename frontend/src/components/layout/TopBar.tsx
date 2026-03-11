@@ -80,7 +80,7 @@ export default function TopBar({ onSettingsClick, currentPage, onPageChange }: T
                         <button
                             key={page}
                             onClick={() => onPageChange(page)}
-                            className="px-4 py-1.5 rounded-lg text-sm font-medium transition-all"
+                            className={`px-4 py-1.5 rounded-lg text-sm font-medium transition-all ${currentPage !== page ? 'hover:bg-white/5' : ''}`}
                             style={{
                                 background: currentPage === page ? 'var(--accent)' : 'transparent',
                                 color: currentPage === page ? '#fff' : 'var(--text-secondary)',

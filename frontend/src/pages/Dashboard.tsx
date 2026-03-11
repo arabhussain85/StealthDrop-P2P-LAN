@@ -139,7 +139,8 @@ function StatCard({ icon, label, value, color }: {
         <motion.div
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            className="rounded-xl p-4"
+            whileHover={{ y: -4, boxShadow: '0 8px 24px var(--accent-glow)' }}
+            className="rounded-xl p-4 transition-all"
             style={{ background: 'var(--bg-card)', border: '1px solid var(--border-primary)' }}
         >
             <div className="flex items-center gap-2 mb-2">
